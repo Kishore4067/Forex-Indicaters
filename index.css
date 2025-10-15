@@ -1,0 +1,498 @@
+*{margin: 0;
+   padding: 0;
+    box-sizing: border-box;}
+
+
+    .logo { margin-top: 10px;
+        font-size: 25px;
+         background: -webkit-linear-gradient(#ec2f00 , #0ece2e);
+        -webkit-background-clip:text;
+       font-family:cursive;  
+     -webkit-text-fill-color: transparent;
+                       }
+
+      .logo img { width: 40px;
+                  position: relative;
+                 top:8px; }
+      
+      nav {display: flex;
+           justify-content: center;
+           
+          }
+
+      nav ul {display: flex;
+        margin-top: 30px;
+        margin-left:340px;
+              }
+
+      nav ul li{display: flex;
+    }
+
+      nav ul li a {margin-left: 50px;
+                   color: white;
+                  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+                   text-decoration: none;
+                   font-size:17px;
+                  font-weight: 600;}
+
+      nav ul li a:hover {color: rgb(134, 216, 41);
+                     transition: 0.4s;}
+
+    header{background-color: black;
+
+      color: white;
+            height: 80px;}
+
+/*cover pic*/
+
+.container1 img{
+    width: 100%
+}
+
+.container2 { display: flex;
+    margin-top: 50px;
+    justify-content: center;
+    column-gap: 50px;
+    text-align: center;
+}
+
+.container2 h1{ font-family: "Alumni Sans SC", sans-serif;
+                color: rgb(44, 41, 41);
+                  font-size: 40px;
+
+}
+
+.container2 p {width: 900px;
+    padding-top: 20px;
+    line-height: 30px;
+    color: #504e4d;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+       font-size: 18px;}
+
+
+.container3 img{ border-radius: 5px;
+width: 600px;
+
+}
+
+.container3 {display: flex;
+    justify-content: center;
+    margin-top: 40px;
+    column-gap: 70px;
+}
+
+.container3 p {
+      width: 600px;
+
+    padding-top: 20px;
+    line-height: 30px;
+    width: 600px;
+    color: #504e4d;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+       font-size: 18px;
+}
+
+.container3 h1 { font-family: "Alumni Sans SC", sans-serif;
+                color: rgb(44, 41, 41);
+                  font-size: 40px;
+       }
+
+
+     .container4 h1 {  font-family: "Alumni Sans SC", sans-serif;
+                padding-top: 60px;
+                
+                  font-size: 50px;
+              font-weight: 550;
+     }
+         .container4 {text-align: center;}
+
+     .container4 .cds {justify-content: center;
+      
+      column-gap: 80px;
+    flex-wrap: wrap;
+       display: flex;}
+
+
+
+       
+.cd1 { 
+        
+  background-color:rgb(0, 0, 0);
+ border-radius: 18px;
+  margin-top: 80px;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+ 
+       height: 365px;
+        width: 250px;}
+
+
+.cd1:hover { 
+              box-shadow: rgba(0, 0, 0, 0.56) 0px 20px 40px 4px;
+              transition: 0.4s;}
+
+
+
+.cd1 img {height: 190px;
+          margin-top: 20px;
+
+        width: 220px;}
+
+.cd1 .title {position: relative;
+  padding-top:15px;
+  font-weight: 500;
+  font-size: 17px;
+  color: rgb(255, 241, 241);
+ 
+          text-align: center;}
+
+.cd1 .price{
+padding-left: 170px;
+padding-top: 10px;
+  font-size: 16px;
+  font-weight: bold;
+  color: rgb(255, 0, 0);
+  
+
+}
+
+.cd1 button {background:#1e90ff;
+   text-transform: uppercase;
+  cursor: pointer;
+     margin-top: 25px;
+  width: 100px;
+    border-radius: 5px;
+   border: none ;
+             height: 35px;}
+
+.cd1 button:hover {background-color: #3fd821;
+     transition: 0.6s;}
+  
+
+ 
+
+.cd1 button a {text-decoration: none;
+  font-weight: 400;
+                font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+                font-size: 15px;
+                color: rgb(255, 255, 255);}
+
+
+.container5 .title h1 {  font-family:sans-serif;
+                padding-top: 60px;
+                  font-size: 30px;
+       font-family: "Alumni Sans SC", sans-serif;
+                color: rgb(44, 41, 41);
+                  font-size: 50px;
+                  font-weight: 550;
+                  text-align: center;
+ }
+
+ .article1 img{height: 400px;
+              border-radius: 5px;
+                width: 600px;}
+
+.article1{padding-top: 50px;}
+
+
+  .article1 h2 { font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+           color:rgb(207, 58, 58);
+           padding-top: 10px;
+           font-weight: 500;
+
+  }
+
+  .article1 p { font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+                color:black;
+                width: 500px;
+                padding-top: 10px;
+
+  }
+
+  .article1 button { background:#1e90ff;
+   text-transform: uppercase;
+  cursor: pointer;
+     margin-top: 25px;
+  width: 100px;
+    border-radius: 5px;
+   border: none ;
+   color: white;
+             height: 35px;
+  }
+
+  .articles{display: flex;
+    column-gap: 20px;
+justify-content: center;
+flex-wrap: wrap;
+
+  } 
+
+  .container6 .title h1 {  font-family:system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+                padding-top: 60px;
+                font-weight: 600;
+                  text-align: center;
+                
+       font-family: "Alumni Sans SC", sans-serif;
+                color: rgb(83, 78, 78);
+                  font-size: 50px; }
+
+
+.metatrader {display: flex;
+  padding-top: 40px;
+               column-gap: 100px;
+             justify-content: center;}
+
+.metatrader1 h2{
+             font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+              font-size: 30px;
+              padding-bottom: 20px;
+              font-weight: 450;
+              color: #18191a;
+
+}
+
+
+.metatrader1 p {
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+            color: #504e4d;
+            font-size: 17px;
+            line-height: 2;
+            
+            
+}
+
+
+.metatrader1 button { background:#1e90ff;
+   text-transform: uppercase;
+  cursor: pointer;
+     margin-top: 25px;
+  margin-left: 20px;
+    border-radius: 5px;
+   border: none ;
+   color: white;
+   width: 140px;
+             height: 35px;
+}
+
+.metatrader1 button:hover{background-color: #1b700a;
+     transition: 0.6s;
+  }
+
+
+   .container7{ border-style: dotted;
+    margin-top: 30px;
+    background-color:black;
+    height: 290px;
+    padding-right: 80px;
+    justify-content: center;
+
+text-align: center;
+      padding-top:50px;   
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+            display: flex;}
+
+
+  .first {width: 320px;
+      height: 232px;
+  margin-left: 50px;
+    }
+ 
+  .first h4 a{font-size: 20px;
+      font-family: "Alumni Sans SC", sans-serif;
+          font-size: 30px;
+      color: white;
+      text-decoration: none
+ 
+          }
+
+
+  .first h4:hover{transform: translatex(7px);
+          transition: 0.7s;}
+
+
+  .first ul {padding-top: 7px;
+      padding-left: 20px;}
+
+  .first ul li {list-style: none;
+        padding-top: 15px;}
+
+  .first ul li a {text-decoration: none;
+    font-size: 17px;
+                color: gray;}
+
+
+  footer  {background-color:#121212 ;
+    color: rgb(0, 0, 0);
+  
+   }
+
+ 
+
+  .first ul li:hover{transform: translatex(7px);
+          transition: 0.7s;}
+
+
+
+ /* =========================
+   RESPONSIVE STYLES (768px)
+   ========================= */
+@media (max-width: 768px) {
+  /* NAVIGATION */
+  header {
+    height: auto;
+    padding: 10px;
+  }
+
+  nav {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  nav ul {
+    margin: 10px 0 0 0;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  nav ul li a {
+    margin: 10px 0;
+    font-size: 15px;
+  }
+
+  .logo {
+    font-size: 18px;
+    text-align: center;
+  }
+
+  .logo img {
+    width: 30px;
+    top: 5px;
+  }
+
+
+  /* HERO / CONTAINERS */
+  .container2,
+  .container3 {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    column-gap: 0;
+  }
+
+  .container2 p,
+  .container3 p {
+    width: 100%;
+    padding: 10px;
+    font-size: 16px;
+  }
+
+  .container2 img,
+  .container3 img {
+    width: 100%;
+    max-width: 500px;
+    height: auto;
+  }
+
+  .container2 h1,
+  .container3 h1 {
+    font-size: 35px;
+  }
+
+  .right h1{margin-top: 20px;}
+  .right p{margin-top: 10px;}
+  .right img {margin-top: 15px;}
+  .left p{  margin-top:15px;
+
+  }
+
+  /* CARDS SECTION */
+  .container4 h1 {
+    font-size: 36px;
+  }
+
+  .container4 .cds {
+    flex-direction: column;
+   align-items: center;
+    display: flex;
+    gap: 20px;
+    
+  }
+
+  .cd1 {
+    width: 250px;
+    margin-top: 30px;
+    height: 400px;
+  }
+
+  .cd1 img {
+    width: 90%;
+    height: auto;
+  }
+
+  .cd1 button {height: 30px;}
+
+  .cd1 .price p {padding-right: 5px;}
+
+  .cd1 button a{font-size: 14px;}
+
+  /* ARTICLES */
+
+  .container6 .title h1{ font-size: 42px;
+
+
+
+  }
+  .articles {
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    text-align: center;
+  }
+
+  .article1 h2{font-size: 19px;}
+
+  .article1 img {
+    width: 100%;
+    max-width: 500px;
+    height: auto;
+  }
+
+  .article1 p {
+    width: 100%;
+    font-size: 16px;
+  }
+
+  /* META TRADER SECTION */
+  .metatrader {
+    flex-direction: column;
+    gap: 30px;
+    align-items: center;
+   
+
+  }
+
+  .metatrader1 h2 {
+    font-size: 24px;
+    text-align: center;
+  }
+
+  .metatrader1 button {margin-left: 50px;}
+    /* Footer */
+  .container7 {
+    flex-direction: column;
+    height: auto;
+    padding: 20px;
+    padding-left: 0px;
+    border-style: none;
+  }
+
+  .first {
+    margin: 20px 0;
+    width: 100%;
+    height: auto;
+  }
+
+  .first h4 a {
+    font-size: 30px;
+  }
+
+}

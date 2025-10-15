@@ -1,0 +1,297 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+}
+
+
+.logo { margin-top: 10px;
+        font-size: 25px;
+         background: -webkit-linear-gradient(#ec2f00 , #0ece2e);
+        -webkit-background-clip:text;
+       font-family:cursive;  
+     -webkit-text-fill-color: transparent;
+                       }
+
+      .logo img { width: 40px;
+                  position: relative;
+                 top:8px; }
+      
+      nav {display: flex;
+           justify-content: center;
+           
+          }
+
+      nav ul {display: flex;
+        margin-top: 30px;
+        margin-left:340px;
+              }
+
+      nav ul li{display: flex;
+    }
+
+      nav ul li a {margin-left: 50px;
+                   color: white;
+                  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+                   text-decoration: none;
+                   font-size:17px;
+                  font-weight: 600;}
+
+      nav ul li a:hover {color: rgb(134, 216, 41);
+                     transition: 0.4s;}
+
+    header{background-color: black;
+
+      color: white;
+            height: 80px;}
+
+
+    .cover img{width: 100%;}
+
+
+
+
+
+/* Contact form container */
+.container1 {
+  background: #fff;
+  padding: 25px;
+  border-radius: 10px;
+  width: 100%;
+  max-width: 420px;
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.1);
+}
+
+.container1 h2 {
+  margin-bottom: 20px;
+  text-align: center;
+  
+   font-family: "Alumni Sans SC", sans-serif;
+                color: rgb(44, 41, 41);
+                  font-size: 35px;
+}
+
+
+/* Input styles */
+form label {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 18px;
+  margin-top: 10px;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  color: #ee0505;
+}
+
+form input,
+form textarea {
+  width: 100%;
+  padding: 10px 12px;
+  margin-bottom: 15px;
+  margin-top: 5px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 15px;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+/* Focus effect */
+form input:focus,
+form textarea:focus {
+  border-color: #007bff;
+  outline: none;
+  box-shadow: 0 0 5px rgba(0,123,255,0.3);
+}
+
+/* Button */
+form button {
+  width: 100%;
+  background: #007bff;
+  color: #fff;
+  padding: 12px;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+form button:hover {
+  background: #0056b3;
+}
+
+
+.support img{width:1000px;
+               height: 450px;
+                margin-top: 20px;}
+
+.support {padding-top: 20px;
+          display: flex;
+          justify-content: center;
+    
+       }
+
+.supporttitle h2{text-align: center;
+            font-family: "Alumni Sans SC", sans-serif;
+                color: rgb(44, 41, 41);
+                  font-size: 40px;
+                  margin-top: 30px;
+       }
+
+
+       .map iframe {height:400px;
+        margin-top: 20px;
+       width:400px;}
+
+
+       .map h2{ font-family: "Alumni Sans SC", sans-serif;
+        padding-top: 23px;
+        text-align: center;
+                color: rgb(44, 41, 41);
+                  font-size: 36px;}
+
+       .container{display: flex;
+        margin-top: 50px;
+        column-gap: 40px;
+              justify-content: center;}
+
+
+      .container2{ border-style: dotted;
+    margin-top: 30px;
+    background-color:black;
+    height: 290px;
+    padding-right: 80px;
+    justify-content: center;
+
+text-align: center;
+      padding-top:50px;   
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+            display: flex;}
+
+
+  .first {width: 320px;
+      height: 232px;
+  margin-left: 50px;
+    }
+   .first h4 a{font-size: 20px;
+      font-family: "Alumni Sans SC", sans-serif;
+          font-size: 30px;
+      color: white;
+      text-decoration: none
+ 
+          }
+  .first h4:hover{transform: translatex(7px);
+          transition: 0.7s;}
+
+
+  .first ul {padding-top: 7px;
+      padding-left: 20px;}
+
+  .first ul li {list-style: none;
+        padding-top: 15px;}
+
+  .first ul li a {text-decoration: none;
+    font-size: 17px;
+                color: gray;}
+
+
+  footer  {background-color:#121212 ;
+    color: rgb(0, 0, 0);
+  
+   }
+
+ 
+
+  .first ul li:hover{transform: translatex(7px);
+          transition: 0.7s;}
+
+
+
+@media (max-width: 500px) {
+  /* Navbar */
+
+  nav {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  nav ul {
+    margin: 10px 0 0 0;
+    flex-direction: column;
+    gap: 10px;
+    padding: 0;
+  }
+
+  nav ul li {
+    display: block;
+    margin: 5px 0;
+  }
+
+  nav ul li a {
+    margin-left: 0;
+    font-size: 15px;
+  }
+
+  .logo {
+    font-size: 18px;
+    margin-bottom: 8px;
+  }
+
+  .logo img {
+    width: 30px;
+    top: 4px;
+  }
+
+  header {
+    height: auto;
+    padding: 10px 0;
+  }
+
+  .cover img{height: 150px;}
+
+  /* Support image */
+  .support img {
+    width: 100%;
+    height: 180px;
+  }
+
+  form button{width:170px;
+               margin-left:60px;}
+  /* Contact section */
+  .container {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .container1, .map {
+    width: 100%;
+    max-width: 100%;
+    margin-bottom: 20px;
+  }
+
+  .map iframe {
+    width: 100%;
+    height: 250px;
+  }
+
+  /* Footer */
+   /* Footer */
+  .container2 {
+    flex-direction: column;
+    height: auto;
+    padding: 20px;
+    padding-left: 0px;
+    border-style: none;
+  }
+
+  .first {
+    margin: 20px 0;
+    width: 100%;
+    height: auto;
+  }
+
+  .first h4 a {
+    font-size: 30px;
+  }
+}
